@@ -1,0 +1,67 @@
+# TV Firewall
+
+Choose which apps on your TV can use the internet, and block the TV's own ads and tracking.
+
+A firewall for **Fire TV, Google TV and Android TV**. It runs on the TV itself: no root, no PC, no account. **This is a test version.** Thanks for trying it!
+
+![TV Firewall on a Google TV: one app blocked, one blocked only in Kids mode](screenshots/main-google-tv.png)
+
+## Download
+
+**[Download TVFirewall.apk](https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/TVFirewall.apk)** (always the newest version)
+
+On a Fire TV or Google TV, use the **Downloader** app and enter this address:
+
+```
+https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/TVFirewall.apk
+```
+
+## What it does
+- **Block any app** from the internet, always or only at certain times.
+- **Blocks the TV's own ads and tracking** from the start (home-screen ads, telemetry), using public Smart TV and Fire TV block lists.
+- **Block ads in all apps**, or only in the apps you pick. If an app stops working, "Block nothing in this app" fixes it in one press.
+- **Kids mode and bedtime:** chosen apps go offline while Kids mode is on, or during set hours.
+- **DNS server choice** for the whole TV or per app: Cloudflare, Cloudflare for Families, AdGuard, AdGuard Family, Quad9, Google or your own.
+- **Activity log:** what was blocked in the last 24 hours, from which app and why.
+- **PIN lock**, statistics, a list of websites that are never blocked, and "test a website".
+
+![The menu for one app, on a Fire TV](screenshots/app-menu-fire-tv.png)
+
+## Works on
+| Device | Status |
+| --- | --- |
+| Fire TV Stick 4K Max (Fire OS 8) | Tested |
+| TCL Google TV (Android 14) | Tested |
+| Other Fire TV / Google TV / Android TV on Android 8 or newer | Should work: **please tell me!** |
+| Fire Sticks on Fire OS 5 or 6, Samsung TVs, LG TVs, Roku, Apple TV | Won't work |
+
+## Install
+1. Allow apps from unknown sources:
+   - **Fire TV:** Settings → My Fire TV → Developer options → Install unknown apps → turn on **Downloader**. If you don't see Developer options: Settings → My Fire TV → About, press OK on the device name 7 times.
+   - **Google TV / Android TV:** Settings → Apps → Security & restrictions → Unknown sources → turn on the app you'll download with.
+2. Open **Downloader**, enter the address above and install.
+3. Open **TV Firewall**. On Fire TV it's under **Apps** (hold Home → Apps).
+4. The TV asks to allow a **VPN connection**. Choose OK. This is how Android lets an app filter traffic; see below.
+
+## Good to know
+- **It is not a VPN service.** TV Firewall uses Android's VPN feature as a filter on the TV itself. Your traffic is not sent to me or to any server, and your IP address does not change.
+- **One VPN at a time.** Android allows only one VPN app to run, so TV Firewall can't be on at the same time as another VPN app.
+- **Some apps do their own lookups.** Apps that use their own encrypted DNS skip the ad blocking and the DNS choice. Blocking an app's internet completely still works for them.
+- **Ad blocking can break free, ad-funded apps.** That is why "all ads in all apps" is off until you turn it on.
+
+## Privacy
+- No accounts, no ads, no tracking. TV Firewall does not collect, store or send your data anywhere.
+- Your rules and statistics stay on your TV.
+- The only connections the app makes itself are: downloading the public block lists you turn on (from raw.githubusercontent.com), asking GitHub once a day whether a newer TV Firewall is out (you can switch this off in Settings), and passing website-name lookups to your normal DNS server, or to the one you choose in Settings.
+
+## Updating
+Once a day, when you open it, TV Firewall checks this page for a newer version and tells you if there is one. **Settings → Update TV Firewall** installs it after Android asks you to confirm. Your rules are kept. You can turn the daily check off with **Settings → Daily update check**.
+
+## Feedback
+Please [open an issue](https://github.com/FirstMistborn/tv-firewall-releases/issues) or reply on Reddit with:
+- Your TV / streaming stick model
+- What worked, what didn't, and anything confusing
+- Screenshots help a lot (crop out anything personal)
+
+## Copyright
+Copyright (c) 2026 FirstMistborn. All rights reserved. TV Firewall may not be copied, modified, or redistributed without prior written permission from the author. See [NOTICE.md](NOTICE.md).
