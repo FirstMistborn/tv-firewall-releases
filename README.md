@@ -49,6 +49,8 @@ https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/T
 - **One VPN at a time.** Android allows only one VPN app to run, so TV Firewall can't be on at the same time as another VPN app.
 - **How blocking works.** With ad blocking on (it is from the start), a blocked app can't look up websites, so it can't load anything new. It can still use addresses it already knows, so an app that was open when you blocked it may keep working for a while. For a complete cut-off, switch off both settings under **Ads & tracking** and leave the DNS server on automatic: TV Firewall then drops everything a blocked app sends.
 - **Some apps do their own lookups.** Apps that use their own encrypted DNS skip the ad blocking and the DNS choice. Blocking them needs the complete cut-off above.
+- **The PIN protects TV Firewall, not the TV's settings.** Anyone who can open the TV's own Settings can force-stop or remove the app, which turns the firewall off.
+- **Turn Private DNS off.** If the TV has a Private DNS provider set in its network settings, it clashes with TV Firewall and websites may stop loading.
 - **Ad blocking can break free, ad-funded apps.** That is why "all ads in all apps" is off until you turn it on.
 
 ## Privacy
