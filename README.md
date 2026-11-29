@@ -32,6 +32,7 @@ https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/T
 | --- | --- |
 | Fire TV Stick 4K Max (Fire OS 8) | Tested |
 | TCL Google TV (Android 14) | Tested |
+| Fire TV Stick on Fire OS 7.7.1.7 | Working, reported by a tester on Reddit |
 | Other Fire TV / Google TV / Android TV on Android 8 or newer | Should work: **please tell me!** |
 | Fire Sticks on Fire OS 5 or 6, Samsung TVs, LG TVs, Roku, Apple TV | Won't work |
 
