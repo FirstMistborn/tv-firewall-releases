@@ -17,10 +17,10 @@ https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/T
 ```
 
 ## What it does
-- **Block any app** from the internet, always or only at certain times.
+- **Block any app**, always or only at certain times. How completely depends on your ad settings: see *How blocking works* below.
 - **Blocks the TV's own ads and tracking** from the start (home-screen ads, telemetry), using public Smart TV and Fire TV block lists.
 - **Block ads in all apps**, or only in the apps you pick. If an app stops working, "Block nothing in this app" fixes it in one press.
-- **Kids mode and bedtime:** chosen apps go offline while Kids mode is on, or during set hours.
+- **Kids mode and bedtime:** chosen apps are blocked while Kids mode is on, or during set hours.
 - **DNS server choice** for the whole TV or per app: Cloudflare, Cloudflare for Families, AdGuard, AdGuard Family, Quad9, Google or your own.
 - **Activity log:** what was blocked in the last 24 hours, from which app and why.
 - **PIN lock**, statistics, a list of websites that are never blocked, and "test a website".
@@ -47,7 +47,8 @@ https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/T
 ## Good to know
 - **It is not a VPN service.** TV Firewall uses Android's VPN feature as a filter on the TV itself. Your traffic is not sent to me or to any server, and your IP address does not change.
 - **One VPN at a time.** Android allows only one VPN app to run, so TV Firewall can't be on at the same time as another VPN app.
-- **Some apps do their own lookups.** Apps that use their own encrypted DNS skip the ad blocking and the DNS choice. Blocking an app's internet completely still works for them.
+- **How blocking works.** With ad blocking on (it is from the start), a blocked app can't look up websites, so it can't load anything new. It can still use addresses it already knows, so an app that was open when you blocked it may keep working for a while. For a complete cut-off, switch off both settings under **Ads & tracking** and leave the DNS server on automatic: TV Firewall then drops everything a blocked app sends.
+- **Some apps do their own lookups.** Apps that use their own encrypted DNS skip the ad blocking and the DNS choice. Blocking them needs the complete cut-off above.
 - **Ad blocking can break free, ad-funded apps.** That is why "all ads in all apps" is off until you turn it on.
 
 ## Privacy
