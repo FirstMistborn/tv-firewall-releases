@@ -2,6 +2,20 @@
 
 Every version, newest first. Downloads are on the [Releases page](https://github.com/FirstMistborn/tv-firewall-releases/releases).
 
+## 1.10.1 (test) · 30 November 2026
+
+**A fix for TCL TVs, and a first try at Fire OS 7.**
+
+**New**
+- **Start after a restart (TCL TVs).** TCL stops apps starting themselves, so after an update or a restart the firewall stayed off until you opened the app. TV Firewall now says so on TCL TVs, and Settings → Start after a restart fixes it for good. Turn on ADB debugging first, then choose Allow when the TV asks. Tested on a TCL Google TV (Android 14): the firewall came back by itself within 15 seconds of an update.
+
+**Test: Fire OS 7 / Android 9**
+- Android 9 has no simple way to tell which app made a lookup, so per-app rules (Block always, per-app DNS, per-app ads) probably did nothing there while ad blocking was on. TV Firewall now reads it from Android's list of open connections instead. I can't test this myself; if you're on Fire OS 7, please tell me whether blocking an app or giving one app its own DNS works.
+
+Nothing changes on Fire OS 8, Google TV or Android 10 and newer.
+
+[Download 1.10.1](https://github.com/FirstMistborn/tv-firewall-releases/releases/tag/v1.10.1)
+
 ## 1.10.0 (test) · 30 November 2026
 
 **A clearer app list, a stronger PIN lock, and plainer words about what blocking does.**
