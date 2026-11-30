@@ -2,6 +2,19 @@
 
 Every version, newest first. Downloads are on the [Releases page](https://github.com/FirstMistborn/tv-firewall-releases/releases).
 
+## 1.10.2 (test) · 30 November 2026
+
+**Separate DNS servers for installed apps and system apps, and a new icon.**
+
+**New**
+- **DNS for installed apps and DNS for system apps.** Settings had one DNS server for every app. It now has two: one for the apps under Installed and one for the apps under System. For example, set installed apps to AdGuard and leave system apps on your router, and apps you install later use AdGuard by themselves. One app can still have its own DNS server, and that wins over both. After the update both settings are whatever your old one was, so nothing changes until you change it. Tested on a Fire TV Stick 4K Max (Fire OS 8) and a TCL Google TV (Android 14).
+- **New icon and banner.** On Google TV the new icon shows straight away. A Fire TV Stick may keep showing the old one for a while; mine still did after the update and a restart.
+
+**Still a test: Fire OS 7 / Android 9**
+- Nothing new here since 1.10.1. If you're on Fire OS 7, please tell me whether blocking an app or giving one app its own DNS works.
+
+[Download 1.10.2](https://github.com/FirstMistborn/tv-firewall-releases/releases/tag/v1.10.2)
+
 ## 1.10.1 (test) · 30 November 2026
 
 **A fix for TCL TVs, and a first try at Fire OS 7.**

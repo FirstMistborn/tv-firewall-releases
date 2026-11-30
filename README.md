@@ -24,7 +24,7 @@ What's new in each version: **[Changelog](CHANGELOG.md)**
 - **Blocks the TV's own ads and tracking** from the start (home-screen ads, telemetry), using public Smart TV and Fire TV block lists.
 - **Block ads in all apps**, or only in the apps you pick. If an app stops working, "Block nothing in this app" fixes it in one press.
 - **Kids mode and bedtime:** chosen apps are blocked while Kids mode is on, or during set hours.
-- **DNS server choice** for the whole TV or per app: Cloudflare, Cloudflare for Families, AdGuard, AdGuard Family, Quad9, Google or your own.
+- **DNS server choice** for installed apps, for system apps and per app: Cloudflare, Cloudflare for Families, AdGuard, AdGuard Family, Quad9, Google or your own.
 - **Activity log:** what was blocked in the last 24 hours, from which app and why.
 - **PIN lock**, statistics, a list of websites that are never blocked, and "test a website".
 
