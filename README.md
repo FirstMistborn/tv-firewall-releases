@@ -16,6 +16,8 @@ On a Fire TV or Google TV, use the **Downloader** app and enter this address:
 https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/TVFirewall.apk
 ```
 
+What's new in each version: **[Changelog](CHANGELOG.md)**
+
 ## What it does
 - **Block any app**, always or only at certain times. How completely depends on your ad settings: see *How blocking works* below.
 - **Installed and System lists**, with a line on what the better-known system apps do and a "Keep allowed" tag on the ones the TV relies on.
