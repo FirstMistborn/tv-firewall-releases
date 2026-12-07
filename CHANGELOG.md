@@ -2,6 +2,33 @@
 
 Every version, newest first. Downloads are on the [Releases page](https://github.com/FirstMistborn/tv-firewall-releases/releases).
 
+## 1.11.0 (test) · 7 December 2026
+
+**Copy your rules to another TV, a say over newly installed apps, and a shorter app menu.**
+
+**New**
+- **Copy rules to another TV.** Settings → Copy rules to another TV sends this TV's rules to another TV on the same home network. One TV shows a 6-digit code for two minutes; the other finds it, asks for the code and replaces its own rules after you confirm. Your PIN is not copied. The rules travel over your home network without encryption. Tested from a Fire TV Stick 4K Max to a TCL Google TV; I have not tried it the other way round.
+- **New apps.** When you install an app, TV Firewall tells you the next time you open it and lets you block it. **Settings → New apps** can block every new app until you allow it. Apps that can't use the internet are left out.
+- **Allow for 10 minutes.** A blocked app's menu can let it online for 10 minutes and then block it again by itself.
+- **Block the TV's tracking apps** in one press, under Ads & tracking, on TVs that have tracking apps TV Firewall knows.
+- **Encrypted DNS services are refused.** With ad blocking on, apps can no longer reach the well-known encrypted DNS services to look names up around the block lists. An app that carries its own list of addresses still can. I have not been able to try this against a real app yet.
+- **A welcome screen** the first time you open the app, saying what the VPN request is for.
+- **Check for updates: Every day, Every week or Never**, replacing the on/off setting, and Settings shows when the last check was.
+
+**Changed**
+- **A shorter app menu.** An app's menu shows the three internet choices. Ads, DNS, the block log and pinning are under **More for this app**. The menu also says when a blocked app can still reach addresses it already knows.
+- **Left and right change tabs**, each tab remembers which row you were on, and Back goes to the tabs before it leaves the app.
+- **Easier to read.** Dim text is lighter, the header buttons have an outline, tick boxes replace On/Off words in Ads & tracking, empty lists say why they are empty, and the top and bottom margins clear the edge some TVs crop.
+
+**Fixed**
+- An app you had blocked, removed and installed again was no longer blocked.
+- A blocked app could keep using a website for a while after you blocked it. Lookups are now remembered for only five seconds while any app is blocked.
+- Rules copied in from another TV or over ADB are checked before they are used.
+- Update errors say what went wrong.
+
+Tested on a Fire TV Stick 4K Max (Fire OS 8) and a TCL Google TV (Android 14).
+
+[Download 1.11.0](https://github.com/FirstMistborn/tv-firewall-releases/releases/tag/v1.11.0)
 ## 1.10.2 (test) · 30 November 2026
 
 **Separate DNS servers for installed apps and system apps, and a new icon.**

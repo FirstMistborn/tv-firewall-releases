@@ -26,6 +26,7 @@ What's new in each version: **[Changelog](CHANGELOG.md)**
 - **Kids mode and bedtime:** chosen apps are blocked while Kids mode is on, or during set hours.
 - **DNS server choice** for installed apps, for system apps and per app: Cloudflare, Cloudflare for Families, AdGuard, AdGuard Family, Quad9, Google or your own.
 - **Activity log:** what was blocked in the last 24 hours, from which app and why.
+- **Copy your rules to another TV** on the same home network, and choose whether newly installed apps are blocked until you allow them.
 - **PIN lock**, statistics, a list of websites that are never blocked, and "test a website".
 
 ![The menu for one app, on a Fire TV](screenshots/app-menu-fire-tv.png)
@@ -60,10 +61,10 @@ What's new in each version: **[Changelog](CHANGELOG.md)**
 ## Privacy
 - No accounts, no ads, no tracking. TV Firewall does not collect, store or send your data anywhere.
 - Your rules and statistics stay on your TV.
-- The only connections the app makes itself are: downloading the public block lists you turn on (from raw.githubusercontent.com), asking GitHub once a day whether a newer TV Firewall is out (you can switch this off in Settings), and passing website-name lookups to your normal DNS server, or to the one you choose in Settings.
+- The only connections the app makes itself are: downloading the public block lists you turn on (from raw.githubusercontent.com), asking GitHub once a day whether a newer TV Firewall is out (you can make this weekly or switch it off in Settings), sending your rules to another TV on your home network when you ask it to, and passing website-name lookups to your normal DNS server, or to the one you choose in Settings.
 
 ## Updating
-Once a day, when you open it, TV Firewall checks this page for a newer version and tells you if there is one. **Settings → Update TV Firewall** installs it after Android asks you to confirm. Your rules are kept. You can turn the daily check off with **Settings → Daily update check**.
+Once a day, when you open it, TV Firewall checks this page for a newer version and tells you if there is one. **Settings → Update TV Firewall** installs it after Android asks you to confirm. Your rules are kept. **Settings → Check for updates** changes it to once a week or never.
 
 ## Feedback
 Please [open an issue](https://github.com/FirstMistborn/tv-firewall-releases/issues) or reply on Reddit with:
