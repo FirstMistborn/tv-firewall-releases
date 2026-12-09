@@ -10,7 +10,7 @@ A firewall for **Fire TV, Google TV and Android TV**. It runs on the TV itself: 
 
 **[Download TVFirewall.apk](https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/TVFirewall.apk)** (always the newest version)
 
-On a Fire TV or Google TV, use the **Downloader** app and enter this address:
+On a Fire TV or Google TV, use the **Downloader** app and enter the code **1260550** (thanks to RayzaEFC for setting it up), or this address:
 
 ```
 https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/TVFirewall.apk
@@ -46,7 +46,7 @@ Virus scan of version 1.11.0: **[0 of 66 scanners flag it on VirusTotal](https:/
 1. Allow apps from unknown sources:
    - **Fire TV:** Settings → My Fire TV → Developer options → Install unknown apps → turn on **Downloader**. If you don't see Developer options: Settings → My Fire TV → About, press OK on the device name 7 times.
    - **Google TV / Android TV:** Settings → Apps → Security & restrictions → Unknown sources → turn on the app you'll download with.
-2. Open **Downloader**, enter the address above and install.
+2. Open **Downloader**, enter the code or the address above and install.
 3. Open **TV Firewall**. On Fire TV it's under **Apps** (hold Home → Apps).
 4. The TV asks to allow a **VPN connection**. Choose OK. This is how Android lets an app filter traffic; see below.
 
