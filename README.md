@@ -18,6 +18,8 @@ https://github.com/FirstMistborn/tv-firewall-releases/releases/latest/download/T
 
 What's new in each version: **[Changelog](CHANGELOG.md)**
 
+Virus scan of version 1.11.0: **[0 of 66 scanners flag it on VirusTotal](https://www.virustotal.com/gui/file/afeb21d44b86827bb99ea6ce7ec917c495ec4b8c596d13ddbe8aef9a3f78f3fa)**
+
 ## What it does
 - **Block any app**, always or only at certain times. How completely depends on your ad settings: see *How blocking works* below.
 - **Installed and System lists**, with a line on what the better-known system apps do and a "Keep allowed" tag on the ones the TV relies on.
