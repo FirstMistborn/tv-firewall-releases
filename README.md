@@ -22,11 +22,11 @@ Virus scan of version 1.11.0: **[0 of 66 scanners flag it on VirusTotal](https:/
 
 ## What it does
 - **Block any app**, always or only at certain times. How completely depends on your ad settings: see *How blocking works* below.
-- **Installed and System lists**, with a line on what the better-known system apps do and a "Keep allowed" tag on the ones the TV relies on.
+- **Installed and System lists**, with a line on what the better-known system apps do and a "Keep allowed" tag on the ones the TV relies on. Amazon's pre-installed apps start under System, and any app can be moved between the two lists.
 - **Blocks the TV's own ads and tracking** from the start (home-screen ads, telemetry), using public Smart TV and Fire TV block lists.
 - **Block ads in all apps**, or only in the apps you pick. If an app stops working, "Block nothing in this app" fixes it in one press.
 - **Kids mode and bedtime:** chosen apps are blocked while Kids mode is on, or during set hours.
-- **DNS server choice** for installed apps, for system apps and per app: Cloudflare, Cloudflare for Families, AdGuard, AdGuard Family, Quad9, Google or your own.
+- **DNS server choice** for installed apps, for system apps and per app: Cloudflare, Cloudflare for Families, AdGuard, AdGuard Family, Quad9, Google or your own. **Backup DNS** in Settings decides whether Cloudflare and Google step in when your router's DNS doesn't answer.
 - **Activity log:** what was blocked in the last 24 hours, from which app and why.
 - **Copy your rules to another TV** on the same home network, and choose whether newly installed apps are blocked until you allow them.
 - **PIN lock**, statistics, a list of websites that are never blocked, and "test a website".
@@ -63,7 +63,7 @@ Virus scan of version 1.11.0: **[0 of 66 scanners flag it on VirusTotal](https:/
 ## Privacy
 - No accounts, no ads, no tracking. TV Firewall does not collect, store or send your data anywhere.
 - Your rules and statistics stay on your TV.
-- The only connections the app makes itself are: downloading the public block lists you turn on (from raw.githubusercontent.com), asking GitHub once a day whether a newer TV Firewall is out (you can make this weekly or switch it off in Settings), sending your rules to another TV on your home network when you ask it to, and passing website-name lookups to your normal DNS server, or to the one you choose in Settings.
+- The only connections the app makes itself are: downloading the public block lists you turn on (from raw.githubusercontent.com), asking GitHub once a day whether a newer TV Firewall is out (you can make this weekly or switch it off in Settings), sending your rules to another TV on your home network when you ask it to, and passing website-name lookups to your normal DNS server, or to the one you choose in Settings. If your router's DNS doesn't answer, lookups go to Cloudflare (1.1.1.1) and then Google (8.8.8.8) instead; **Settings → Backup DNS → None** switches that off.
 
 ## Updating
 Once a day, when you open it, TV Firewall checks this page for a newer version and tells you if there is one. **Settings → Update TV Firewall** installs it after Android asks you to confirm. Your rules are kept. **Settings → Check for updates** changes it to once a week or never.

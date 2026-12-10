@@ -2,6 +2,21 @@
 
 Every version, newest first. Downloads are on the [Releases page](https://github.com/FirstMistborn/tv-firewall-releases/releases).
 
+## 1.11.1 (test) · 11 December 2026
+
+**Choose where apps are listed, and whether Cloudflare and Google are ever used.**
+
+**New**
+- **Move any app between Installed and System.** An app's menu → More for this app → Move to System (or Move to Installed). Only the list it shows in and the DNS group it follows change; its rules stay. Your choice is included when you copy rules to another TV.
+- **Backup DNS.** Until now, if your router's DNS stopped answering, lookups quietly went to Cloudflare and then Google. **Settings → Backup DNS** keeps that (the default) or sets it to **None**, so lookups only ever go to your router or the DNS server you chose. With None, websites stop loading while your router's DNS is down. If the network gives the TV no DNS server at all, Cloudflare and Google are still used, so the TV isn't cut off, and the app says so.
+
+**Changed**
+- **Amazon's pre-installed apps are listed under System**, including the ones you can open, such as Prime Video, Amazon Music, Silk and the Appstore. Thanks to RayzaEFC for pointing this out. Move any of them back with Move to Installed.
+
+**Tested**
+- **Backup DNS and moving apps** on a TCL Google TV (Android 14). Not tried on a Fire TV yet, so Amazon's apps moving to System hasn't been seen there.
+- **Encrypted DNS refusal**, added in 1.11.0: with the firewall on, the Silk browser on a Fire TV Stick 4K Max could not reach Google's encrypted DNS, and with it off it could. An app that carries the service's addresses in its code still gets through.
+
 ## 1.11.0 (test) · 7 December 2026
 
 **Copy your rules to another TV, a say over newly installed apps, and a shorter app menu.**
