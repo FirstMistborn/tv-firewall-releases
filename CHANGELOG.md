@@ -2,6 +2,41 @@
 
 Every version, newest first. Downloads are on the [Releases page](https://github.com/FirstMistborn/tv-firewall-releases/releases).
 
+## 1.12.0 (test) · 20 December 2026
+
+**DNS-over-HTTPS servers, your own block lists, and a switch to block Fire TV system updates.**
+
+**New**
+- **DNS-over-HTTPS links.** The Custom DNS server box takes a DoH link as well as IP addresses, for example `https://freedns.controld.com/x-hagezi-proplus`. You can leave off `https://`, and mix one address and one link. Works for all installed apps, for system apps or for one app. Lookups to the link are sent over HTTPS on your home network, outside TV Firewall's VPN. Thanks to drmvsrinivas for asking.
+- **What happens when the DoH server doesn't answer.** By default, that lookup goes straight to your network's DNS, unencrypted, so apps keep working, and the warning shows from the first time. If your network gives no DNS server, Cloudflare (1.1.1.1) and Google (8.8.8.8) answer it, even with Backup DNS on None. So with the default, lookups are not always encrypted.
+- **DoH only.** Settings → If a DoH server fails → DoH only makes those lookups fail instead: nothing is sent unencrypted or to Cloudflare and Google, including while the Wi-Fi reconnects. An IP address saved next to a link isn't asked. Apps stop loading until the DoH server answers again. The DoH server's own name is still looked up through your network's DNS.
+- **Copy rules leaves DoH links out** unless you choose to include them, after a warning: a link can hold a personal ID from your DNS provider, and copied rules cross your home network unencrypted. The other TV shows "DoH link needed" and asks you to type the link; until then those lookups use the network's DNS, or fail under DoH only.
+
+- **Custom block lists.** Settings → Custom block lists adds HaGeZi Multi LIGHT, or a direct HTTPS link to a list you keep yourself. Up to two lists, one domain per line (hosts-file lines work too). They apply wherever "block all ads" is on, for every app or the apps you pick. Never-blocked websites still win. A failed update keeps the last working list.
+- **Block system updates (Fire TV).** Settings → Block system updates blocks Amazon's system update apps with one switch. This usually stops system updates but isn't guaranteed, and while it's on the TV misses security fixes. App updates are separate: turn off Automatic Updates in the Appstore for those. The switch only shows on Fire TV.
+- **Support TV Firewall.** Settings → Support TV Firewall shows the address of an optional tip page, ko-fi.com/addisonlabs. The app only shows the address; it doesn't open it or contact Ko-fi. The app is free and stays free, and tips don't unlock anything.
+
+**Changed**
+- **Standby on Google TV.** While a TV with Low Power Standby sleeps, Android cuts off TV Firewall's own internet, so lookups used to time out. Now the firewall steps aside while the TV sleeps: blocked apps stay cut off, and other apps' lookups go straight to your network's DNS, without ad and tracker blocking, your chosen DNS server or DoH only, until the TV wakes. Normal filtering is back within seconds of waking.
+- **Clearer wording about blocking.** A blocked app now shows "DNS blocked" while ad blocking or a chosen DNS server is on, because only its lookups are blocked then; it can still reach addresses it already knows. Its menu says how to cut it off completely.
+- **Backup DNS → None** now says that Cloudflare and Google are still used when the network gives no DNS server at all.
+- The Custom DNS server box uses the keyboard's web-address layout, starts with your current server, and keeps what you typed if it isn't valid.
+- DNS screens and messages show only a DoH link's server name, not the whole link, which can hold a personal ID. The box where you type it still shows all of it.
+- "Kids mode only" now reads "Blocked in Kids mode".
+- **A DNS server that stops answering only affects the apps using it.** Before, one app's dead server sent every app to the network's DNS for a minute.
+- **Answers are checked against the lookup.** An answer from any DNS server, plain or DoH, is only passed on if it's for the same name, type and kind of request.
+- An app that floods the TV with lookups can no longer make TV Firewall hold them all in memory; past a limit, extra lookups are dropped and the app asks again.
+
+**Tested**
+- **DoH links** on a TCL Google TV (Android 14): typed into the Custom DNS server box without `https://`, it saved with `https://` added, and a mistyped link was refused. Set for one app and for a whole group of apps, ad domains were blocked by the DoH server and other sites loaded. With a link that isn't a DoH server, sites still loaded through the network's DNS and the app showed its warning. With a dead link for installed apps and a working one for another app, only the installed apps fell back; the other app kept using its DoH server. An answer too big to pass on gives that one lookup an error instead of sending it over plain DNS. Also tested on a Fire TV Stick 4K Max (Fire OS 8): the link saved without `https://`, a tracker the DoH server blocks was blocked, a link that isn't a DoH server and a dead address both fell back with the warning, and a link could be set for one app. With the default setting, after 20 seconds without Wi-Fi, the TCL's first lookup used DoH again; the Fire TV Stick sent one lookup to the network's DNS first.
+- **DoH only** on both: with a link that isn't a DoH server, lookups failed, including when a working IP address was saved next to the link. While the Wi-Fi was off and coming back, no test lookup was answered by plain DNS, and DoH was back within about 7 seconds. In emulator tests, a capture of the network traffic showed none of those lookups leaving unencrypted.
+- **Updating** from 1.11.1 (TCL) and 1.11.0 (Fire TV Stick) kept the rules.
+- **Going back to an older version:** with a DoH link saved, 1.11.1 and earlier crash on start, so the firewall stays off. Before installing an older version, set every DNS server that uses a link back to an address or Automatic: Settings → DNS for installed apps, Settings → DNS for system apps, and any app's own DNS server under More for this app. If it already crashes, clear TV Firewall's data in the TV's app settings; that also deletes your rules. Copying rules with a DoH link, or with links left out, to a TV on an older version is refused instead.
+- **Standby** on a TCL Google TV (Android 14): the firewall stepped aside within 15 seconds of the TV sleeping and was filtering again within 12 seconds of waking. On a Fire TV Stick 4K Max (Android 11), which has no Low Power Standby, nothing changed through sleep. Not tested: a full night asleep, and casting to a sleeping TV.
+- **Block system updates** on a Fire TV Stick 4K Max: on blocked Amazon's three updater apps and off allowed them again. Whether a real Fire OS update is held back hasn't been seen yet. The switch doesn't show on the TCL.
+- **Custom block lists** on both: HaGeZi Multi LIGHT loaded (177,064 domains) and blocked alongside the built-in lists.
+- **Updating** from 1.11.1 on both TVs kept the rules and left protection running.
+
 ## 1.11.1 (test) · 11 December 2026
 
 **Choose where apps are listed, and whether Cloudflare and Google are ever used.**
